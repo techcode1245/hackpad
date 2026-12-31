@@ -1,4 +1,4 @@
-# hackpad
+# Ameer's hackpad :)
 I designed a custom Hackpad.
 This Hackpad has 7 inputs (6 switches + rotary encoder). It uses QMK firmware, and the layout includes simple, frequently used shortcuts.
 
