@@ -1,8 +1,8 @@
 # Ameer's hackpad :)
 I designed a custom Hackpad.
-This Hackpad has 7 inputs (6 switches + rotary encoder). It uses KMK firmware, and it for easy shortcuts to my favourite website and apps.
+This Hackpad has 7 inputs (6 switches + rotary encoder). It uses KMK firmware, and it is for easy shortcuts to my favourite websites and apps.
 
-I desgined this hackpad to learn electronics and to smoothe my workflow.
+I designed this Hackpad to learn electronics and to smoothen my workflow.
 
 These are all the photos from my project; all the files are given in the repo.
 <img width="1880" height="764" alt="image" src="https://github.com/user-attachments/assets/08c778c6-1aed-431b-b32e-587d04ebcbe4" />
