@@ -1,9 +1,9 @@
 ---
 title: "Hackpad"
 github: "https://github.com/techcode1245/hackpad"
-description: "its a hackpad"
+description: "I designed a custom Hackpad. This Hackpad has 7 inputs (6 switches + rotary encoder). It uses KMK firmware, and it is for easy shortcuts to my favourite websites and apps."
 created_at: "2026-12-29"
-total_time: "5h 12m"
+total_time: "5h 30m"
 ---
 
 # December 30, 2026: Made the schematics
@@ -47,3 +47,13 @@ I decided to go with different colours.
 ![](https://fabricate.hackclub-assets.com/9927e9b15391ce177293f23c097dd41086cc4c3676a335bccab4f23ab005f9f6/image-png/image.png)
 
 **Total time spent: 2h**
+
+# January 1, 2027: Started the firmware part.
+
+I started the firmware part of the macropad just now and am currently learning how to code it.
+I decided to use KMK instead of QMK as it uses Python, and I am using the official docs as a reference.
+Wrote this code only for now:
+
+![](https://fabricate.hackclub-assets.com/f3b6707111114ae4696dfb58c6a4564240c1871bc69b7b999ee9d2e8cd76d436/image-png/2027-01-01_23-27-41.png)
+
+**Total time spent: 18m**
