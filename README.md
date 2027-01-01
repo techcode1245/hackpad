@@ -7,6 +7,8 @@ I designed this Hackpad to learn electronics and to smoothen my workflow.
 These are all the photos from my project; all the files are given in the repo.
 <img width="1880" height="764" alt="image" src="https://github.com/user-attachments/assets/08c778c6-1aed-431b-b32e-587d04ebcbe4" />
 <img width="1820" height="1414" alt="image" src="https://github.com/user-attachments/assets/c37434e6-7bf9-4900-8005-d5412ac28fbd" />
+<img width="1062" height="890" alt="image" src="https://github.com/user-attachments/assets/c077f143-686a-44c8-aea7-407c65bf77e6" />
+
 
 CASE (3D enclosure)
 The case consists of two pieces: a top plate and a bottom case. Inside, there is space where the PCB sits. 
