@@ -3,7 +3,7 @@ title: "Hackpad"
 github: "https://github.com/techcode1245/hackpad"
 description: "I designed a custom Hackpad. This Hackpad has 7 inputs (6 switches + rotary encoder). It uses KMK firmware, and it is for easy shortcuts to my favourite websites and apps."
 created_at: "2026-12-29"
-total_time: "5h 30m"
+total_time: "6h"
 ---
 
 # December 30, 2026: Made the schematics
@@ -57,3 +57,20 @@ Wrote this code only for now:
 ![](https://fabricate.hackclub-assets.com/f3b6707111114ae4696dfb58c6a4564240c1871bc69b7b999ee9d2e8cd76d436/image-png/2027-01-01_23-27-41.png)
 
 **Total time spent: 18m**
+
+# January 2, 2027: Added the firmware.
+<!-- fabricate:entry 8850 -->
+
+Today, I added the firmware for the HackPad. 
+Functionality: Switch 1 is for Hackclub.com, Switch 2 is for YouTube.com, Switch 3 is for WhatsApp, Switch 4 is to Copy, Switch 5 is to Paste, Switch6 is to Cut
+. Photos- 
+
+Overview of the code:
+
+![](https://fabricate.hackclub-assets.com/d0dbbb62a5021fd740b17ef4cf35612384786fccd6445f6391521cc41c499718/image-png/image.png)
+
+
+I used this repo's KMK firmware code as a reference - 
+https://github.com/hx-ever/KMK-macropad/blob/main/Firmware/code.py
+
+**Total time spent: 30m**
